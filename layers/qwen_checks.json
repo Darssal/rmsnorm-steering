@@ -1,0 +1,18 @@
+[
+  {
+    "task": "sst",
+    "layer": 12,
+    "max_h_delta": 4.291534423828125e-06,
+    "max_z_delta": 1.239776611328125e-05,
+    "auc_delta": 0.0,
+    "phase_counts_match": true
+  },
+  {
+    "task": "news",
+    "layer": 12,
+    "max_h_delta": 4.76837158203125e-06,
+    "max_z_delta": 1.049041748046875e-05,
+    "auc_delta": 0.0,
+    "phase_counts_match": true
+  }
+]

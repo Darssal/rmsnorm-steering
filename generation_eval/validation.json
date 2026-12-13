@@ -1,0 +1,48 @@
+{
+  "protocol_sha256": "3f382282267cd4cefaa529c714f4739f20745bfe4b8943cf8a07a84a01b7ddad",
+  "n": 384,
+  "metrics": {
+    "distilbert": {
+      "domains": {
+        "amazon_cells": {
+          "n": 128,
+          "auc": 0.99072265625,
+          "accuracy": 0.953125
+        },
+        "imdb": {
+          "n": 128,
+          "auc": 0.982666015625,
+          "accuracy": 0.9375
+        },
+        "yelp": {
+          "n": 128,
+          "auc": 0.98583984375,
+          "accuracy": 0.921875
+        }
+      },
+      "macro_auc": 0.9864095052083334,
+      "macro_accuracy": 0.9375
+    },
+    "vader": {
+      "domains": {
+        "amazon_cells": {
+          "n": 128,
+          "auc": 0.938720703125,
+          "accuracy": 0.875
+        },
+        "imdb": {
+          "n": 128,
+          "auc": 0.9056396484375,
+          "accuracy": 0.84375
+        },
+        "yelp": {
+          "n": 128,
+          "auc": 0.9156494140625,
+          "accuracy": 0.8125
+        }
+      },
+      "macro_auc": 0.9200032552083334,
+      "macro_accuracy": 0.84375
+    }
+  }
+}

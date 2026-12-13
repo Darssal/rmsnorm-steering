@@ -1,0 +1,40 @@
+{
+  "model": "smol",
+  "task": "sst",
+  "seed": 42183,
+  "layer_zero_index": 15,
+  "per_class": {
+    "probe": 64,
+    "steer": 64,
+    "test": 64
+  },
+  "eps": 1e-05,
+  "probe_auc": 0.80810546875,
+  "unedited_logit_auc": 0.80517578125,
+  "unedited_logit_accuracy": 0.5546875,
+  "angle_deg": [
+    85.11619801161757,
+    77.35520611707456,
+    74.67008000183976
+  ],
+  "phase_counts": {
+    "decrease": 0,
+    "dip": 0,
+    "peak": 127,
+    "increase": 1
+  },
+  "local_max_abs_error": 7.433245993726523e-08,
+  "local_initial_sign_agreement": 1.0,
+  "max_baseline_cache_diff": 4.76837158203125e-06,
+  "output_negative": 88,
+  "output_resolved": 128,
+  "output_slope_median": -0.2753734588623047,
+  "output_spearman": -0.3844991759750961,
+  "output_negative_auroc": 0.340625,
+  "output_sign_accuracy": 0.3125,
+  "always_gain_sign_accuracy": 0.3125,
+  "baseline_a_negative_auroc": 0.5821022727272728,
+  "baseline_u_negative_auroc": 0.7886363636363637,
+  "baseline_gap_negative_auroc": 0.6048295454545455,
+  "runtime_seconds": 36.15
+}

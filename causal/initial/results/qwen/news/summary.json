@@ -1,0 +1,94 @@
+{
+  "n": 128,
+  "sign_tables": [
+    {
+      "threshold": 0.001,
+      "matrix_rows_native_neg_pos_cols_frozen_neg_pos": [
+        [
+          39,
+          0
+        ],
+        [
+          1,
+          88
+        ]
+      ],
+      "native_unresolved": 0,
+      "frozen_unresolved": 0,
+      "either_unresolved": 0,
+      "jointly_resolved": 128,
+      "flipped": 1,
+      "native_negative_switch_to_positive_rate_and_exact_ci95": [
+        0.0,
+        0.0,
+        0.09025110096033434
+      ]
+    },
+    {
+      "threshold": 0.0,
+      "matrix_rows_native_neg_pos_cols_frozen_neg_pos": [
+        [
+          39,
+          0
+        ],
+        [
+          1,
+          88
+        ]
+      ],
+      "native_unresolved": 0,
+      "frozen_unresolved": 0,
+      "either_unresolved": 0,
+      "jointly_resolved": 128,
+      "flipped": 1,
+      "native_negative_switch_to_positive_rate_and_exact_ci95": [
+        0.0,
+        0.0,
+        0.09025110096033434
+      ]
+    },
+    {
+      "threshold": 0.01,
+      "matrix_rows_native_neg_pos_cols_frozen_neg_pos": [
+        [
+          39,
+          0
+        ],
+        [
+          0,
+          87
+        ]
+      ],
+      "native_unresolved": 0,
+      "frozen_unresolved": 2,
+      "either_unresolved": 2,
+      "jointly_resolved": 126,
+      "flipped": 0,
+      "native_negative_switch_to_positive_rate_and_exact_ci95": [
+        0.0,
+        0.0,
+        0.09025110096033434
+      ]
+    }
+  ],
+  "native_minus_frozen_mean": 0.022261408498366393,
+  "paired_mean_stratified_bootstrap_ci95": [
+    0.016826403330294802,
+    0.027806061451756098
+  ],
+  "native_minus_frozen_median": 0.009413650077132796,
+  "median_absolute_difference": 0.026076496249862746,
+  "num_positive_native_minus_frozen": 80,
+  "native_vs_existing_finite_difference_max_error": 0.0037000179290771484,
+  "native_vs_existing_finite_difference_median_error": 0.0006891964003443718,
+  "native_vs_existing_finite_difference_sign_disagreements": 0,
+  "frozen_explicit_autograd_check_n": 16,
+  "frozen_explicit_max_error": 7.073430173143436e-06,
+  "frozen_explicit_median_error": 1.4372940770890352e-06,
+  "frozen_explicit_sign_disagreements": 0,
+  "model": "qwen",
+  "task": "news",
+  "layer_zero_index": 12,
+  "norm_epsilon": 1e-06,
+  "threshold_note": "rows/columns ordered negative then positive"
+}

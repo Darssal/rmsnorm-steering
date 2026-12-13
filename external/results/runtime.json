@@ -1,0 +1,16 @@
+{
+  "torch": "2.7.1+cpu",
+  "transformers": "4.53.3",
+  "numpy": "2.5.5",
+  "dtype": "torch.float32",
+  "threads": 2,
+  "batch": 8,
+  "layer_zero_based": 14,
+  "doses": [
+    0.0,
+    -0.01,
+    0.01,
+    0.1
+  ],
+  "seed": 78411
+}

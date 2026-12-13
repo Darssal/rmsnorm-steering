@@ -1,0 +1,12 @@
+{
+  "n_unique_prompts": 128,
+  "n_trajectories": 384,
+  "n_steps": 8907,
+  "max_recomputed_slope_error": 0.0,
+  "max_first_state_difference_across_arms": 0.0,
+  "max_rounded_local_score_error": {
+    "native": 0.0001741350403369063,
+    "clean": 0.0001315035151533278,
+    "frozen": 0.00020250611014968611
+  }
+}

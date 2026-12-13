@@ -1,0 +1,40 @@
+{
+  "model": "smol",
+  "task": "news",
+  "seed": 42183,
+  "layer_zero_index": 15,
+  "per_class": {
+    "probe": 64,
+    "steer": 64,
+    "test": 64
+  },
+  "eps": 1e-05,
+  "probe_auc": 0.923828125,
+  "unedited_logit_auc": 0.33349609375,
+  "unedited_logit_accuracy": 0.5,
+  "angle_deg": [
+    80.19339739756236,
+    81.9944244360212,
+    79.0320057366341
+  ],
+  "phase_counts": {
+    "decrease": 0,
+    "dip": 0,
+    "peak": 128,
+    "increase": 0
+  },
+  "local_max_abs_error": 1.1574532948754879e-07,
+  "local_initial_sign_agreement": 1.0,
+  "max_baseline_cache_diff": 6.9141387939453125e-06,
+  "output_negative": 96,
+  "output_resolved": 128,
+  "output_slope_median": -0.47582387924194336,
+  "output_spearman": 0.17463605566746015,
+  "output_negative_auroc": 0.6282552083333334,
+  "output_sign_accuracy": 0.25,
+  "always_gain_sign_accuracy": 0.25,
+  "baseline_a_negative_auroc": 0.4860026041666667,
+  "baseline_u_negative_auroc": 0.6334635416666666,
+  "baseline_gap_negative_auroc": 0.5533854166666666,
+  "runtime_seconds": 30.5
+}

@@ -1,0 +1,18 @@
+{
+  "n": 64,
+  "n_positive": 32,
+  "n_negative": 32,
+  "n_resolved": 64,
+  "output_negative": 25,
+  "predicted_negative": 0,
+  "angle_deg": 64.8788820815394,
+  "probe_auc": 0.9287109375,
+  "clean_auc": 0.9697265625,
+  "clean_accuracy": 0.890625,
+  "terminal_negative_auc": 0.9682051282051282,
+  "spearman": 0.6634157509157508,
+  "local_sign_agreement": 1.0,
+  "max_abs_cached_full": 1.9073486328125e-05,
+  "max_abs_local_error": 9.2775436331613e-08,
+  "output_negative_tenth": 23
+}

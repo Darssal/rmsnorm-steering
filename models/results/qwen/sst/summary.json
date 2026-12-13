@@ -1,0 +1,40 @@
+{
+  "model": "qwen",
+  "task": "sst",
+  "seed": 42183,
+  "layer_zero_index": 12,
+  "per_class": {
+    "probe": 64,
+    "steer": 64,
+    "test": 64
+  },
+  "eps": 1e-06,
+  "probe_auc": 0.946044921875,
+  "unedited_logit_auc": 0.971923828125,
+  "unedited_logit_accuracy": 0.8515625,
+  "angle_deg": [
+    83.03609812841037,
+    76.7366354829187,
+    76.72891697825307
+  ],
+  "phase_counts": {
+    "decrease": 0,
+    "dip": 0,
+    "peak": 0,
+    "increase": 128
+  },
+  "local_max_abs_error": 1.8050621853824e-07,
+  "local_initial_sign_agreement": 1.0,
+  "max_baseline_cache_diff": 1.4960765838623047e-05,
+  "output_negative": 3,
+  "output_resolved": 128,
+  "output_slope_median": 1.9201934337615967,
+  "output_spearman": -0.2505268187588668,
+  "output_negative_auroc": 0.16,
+  "output_sign_accuracy": 0.9765625,
+  "always_gain_sign_accuracy": 0.9765625,
+  "baseline_a_negative_auroc": 0.6986666666666667,
+  "baseline_u_negative_auroc": 0.9066666666666666,
+  "baseline_gap_negative_auroc": 0.736,
+  "runtime_seconds": 137.24
+}

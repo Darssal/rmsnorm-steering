@@ -1,0 +1,38 @@
+{
+  "n_prompt": 128,
+  "n_outputs": 384,
+  "clean_opening_probe_auc": 0.781005859375,
+  "clean": {
+    "n": 128,
+    "neg_steps": 0,
+    "steps": 2993,
+    "negative_prompts": 0,
+    "true_negative_steps": 0,
+    "mean_new_tokens": 22.5546875,
+    "capped": 22,
+    "empty": 0,
+    "local_max_error": 0.0001315035151533278
+  },
+  "native": {
+    "n": 128,
+    "neg_steps": 0,
+    "steps": 2962,
+    "negative_prompts": 0,
+    "true_negative_steps": 0,
+    "mean_new_tokens": 22.2578125,
+    "capped": 15,
+    "empty": 0,
+    "local_max_error": 0.0001741350403369063
+  },
+  "frozen": {
+    "n": 128,
+    "neg_steps": 0,
+    "steps": 2952,
+    "negative_prompts": 0,
+    "true_negative_steps": 0,
+    "mean_new_tokens": 22.1796875,
+    "capped": 15,
+    "empty": 0,
+    "local_max_error": 0.00020250611014968611
+  }
+}

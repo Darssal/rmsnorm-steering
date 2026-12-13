@@ -1,0 +1,49 @@
+{
+  "numpy": "2.3.5",
+  "seeds": [
+    1901,
+    1902,
+    1903,
+    1904,
+    1905,
+    1906,
+    1907,
+    1908,
+    1909,
+    1910,
+    1911,
+    1912,
+    1913,
+    1914,
+    1915,
+    1916,
+    1917,
+    1918,
+    1919,
+    1920
+  ],
+  "bootstrap_replicates": 2000,
+  "bootstrap_seed": 82719,
+  "unit": "random network and prompt sample",
+  "sample_per_input_distribution_per_seed": 256,
+  "d": 32,
+  "alignment": 0.5,
+  "plane_fraction": 0.9,
+  "depths": [
+    1,
+    2,
+    4,
+    8
+  ],
+  "strengths": [
+    0.0,
+    0.25,
+    1.0
+  ],
+  "fd_probe_inputs_per_seed_per_condition": 8,
+  "fd_step": 1e-05,
+  "max_abs_fd_error": 2.1995913535022282e-08,
+  "epsilon": 0,
+  "dtype": "float64",
+  "order_seed": 104729
+}

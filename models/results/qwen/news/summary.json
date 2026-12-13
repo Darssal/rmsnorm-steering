@@ -1,0 +1,40 @@
+{
+  "model": "qwen",
+  "task": "news",
+  "seed": 42183,
+  "layer_zero_index": 12,
+  "per_class": {
+    "probe": 64,
+    "steer": 64,
+    "test": 64
+  },
+  "eps": 1e-06,
+  "probe_auc": 0.941650390625,
+  "unedited_logit_auc": 0.819580078125,
+  "unedited_logit_accuracy": 0.578125,
+  "angle_deg": [
+    80.17571242202064,
+    79.00170813035871,
+    76.19033136410286
+  ],
+  "phase_counts": {
+    "decrease": 0,
+    "dip": 0,
+    "peak": 128,
+    "increase": 0
+  },
+  "local_max_abs_error": 1.6738900617679908e-07,
+  "local_initial_sign_agreement": 1.0,
+  "max_baseline_cache_diff": 1.0967254638671875e-05,
+  "output_negative": 39,
+  "output_resolved": 128,
+  "output_slope_median": 1.8676519393920898,
+  "output_spearman": -0.648999725325032,
+  "output_negative_auroc": 0.20599250936329588,
+  "output_sign_accuracy": 0.6953125,
+  "always_gain_sign_accuracy": 0.6953125,
+  "baseline_a_negative_auroc": 0.18553730913281474,
+  "baseline_u_negative_auroc": 0.1613367905502737,
+  "baseline_gap_negative_auroc": 0.05733218092768655,
+  "runtime_seconds": 76.5
+}

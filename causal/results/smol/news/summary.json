@@ -1,0 +1,89 @@
+{
+  "layer_zero_index": 15,
+  "epsilon": 1e-05,
+  "max_zero_dose_gap_discrepancy": 0.0,
+  "max_natural_vs_main_run_discrepancy": 6.616115570068359e-06,
+  "max_frozen_layer_vs_direct_formula_error": 9.5367431640625e-07,
+  "rows": [
+    {
+      "model": "smol",
+      "task": "news",
+      "dose": 0.0,
+      "n": 32,
+      "mean_natural_shift": 0.0,
+      "mean_frozen_shift": 0.0,
+      "mean_natural_minus_frozen": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0,
+      "median_absolute_difference": 0.0,
+      "signs_resolved": 0,
+      "opposite_signs": 0,
+      "negative_natural": 0,
+      "negative_frozen": 0,
+      "denominator_ratio_range": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "model": "smol",
+      "task": "news",
+      "dose": 0.05,
+      "n": 32,
+      "mean_natural_shift": -0.024486955255270004,
+      "mean_frozen_shift": -0.024427862837910652,
+      "mean_natural_minus_frozen": -5.909241735935211e-05,
+      "ci95_low": -0.0004126105923205614,
+      "ci95_high": 0.0002941796090453863,
+      "median_absolute_difference": 0.0006921291351318359,
+      "signs_resolved": 32,
+      "opposite_signs": 0,
+      "negative_natural": 25,
+      "negative_frozen": 25,
+      "denominator_ratio_range": [
+        0.9908822178840637,
+        1.0014067888259888
+      ]
+    },
+    {
+      "model": "smol",
+      "task": "news",
+      "dose": 0.25,
+      "n": 32,
+      "mean_natural_shift": -0.13179862685501575,
+      "mean_frozen_shift": -0.1333195548504591,
+      "mean_natural_minus_frozen": 0.0015209279954433441,
+      "ci95_low": -3.549270331859571e-06,
+      "ci95_high": 0.00321749998256564,
+      "median_absolute_difference": 0.0015318691730499268,
+      "signs_resolved": 32,
+      "opposite_signs": 0,
+      "negative_natural": 26,
+      "negative_frozen": 26,
+      "denominator_ratio_range": [
+        0.9794062972068787,
+        1.0315414667129517
+      ]
+    },
+    {
+      "model": "smol",
+      "task": "news",
+      "dose": 0.75,
+      "n": 32,
+      "mean_natural_shift": -0.5197330750524998,
+      "mean_frozen_shift": -0.6627005767077208,
+      "mean_natural_minus_frozen": 0.14296750165522099,
+      "ci95_low": 0.08849481139332056,
+      "ci95_high": 0.20280672730877994,
+      "median_absolute_difference": 0.14698576927185059,
+      "signs_resolved": 32,
+      "opposite_signs": 0,
+      "negative_natural": 23,
+      "negative_frozen": 23,
+      "denominator_ratio_range": [
+        1.1192455291748047,
+        1.2518919706344604
+      ]
+    }
+  ]
+}

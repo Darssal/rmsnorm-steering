@@ -1,0 +1,58 @@
+[
+  {
+    "path": "bert/config.json",
+    "url": "https://huggingface.co/distilbert/distilbert-base-uncased-finetuned-sst-2-english/resolve/714eb0fa89d2f80546fda750413ed43d93601a13/config.json",
+    "upstream_digest": "b57fe5dfcb8ec3f9bab35ed427c3434e3c7dd1ba",
+    "sha256": "582122c8f414793d131e10022ce9ba04e3811a9da6389137ee2f18665b4f4d15",
+    "bytes": 629
+  },
+  {
+    "path": "bert/vocab.txt",
+    "url": "https://huggingface.co/distilbert/distilbert-base-uncased-finetuned-sst-2-english/resolve/714eb0fa89d2f80546fda750413ed43d93601a13/vocab.txt",
+    "upstream_digest": "fb140275c155a9c7c5a3b3e0e77a9e839594a938",
+    "sha256": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3",
+    "bytes": 231508
+  },
+  {
+    "path": "bert/tokenizer_config.json",
+    "url": "https://huggingface.co/distilbert/distilbert-base-uncased-finetuned-sst-2-english/resolve/714eb0fa89d2f80546fda750413ed43d93601a13/tokenizer_config.json",
+    "upstream_digest": "3ed34255a7cb8e6706a8bb21993836e99e7b959f",
+    "sha256": "5ab9097b4149371c5fd52b2d6e26cb6f9c07c0d19fcfdda895b1adad6b57c3e0",
+    "bytes": 48
+  },
+  {
+    "path": "bert/model.safetensors",
+    "url": "https://huggingface.co/distilbert/distilbert-base-uncased-finetuned-sst-2-english/resolve/714eb0fa89d2f80546fda750413ed43d93601a13/model.safetensors",
+    "upstream_digest": "7c3919835e442510166d267fe7cbe847e0c51cd26d9ba07b89a57b952b49b8aa",
+    "sha256": "7c3919835e442510166d267fe7cbe847e0c51cd26d9ba07b89a57b952b49b8aa",
+    "bytes": 267832558
+  },
+  {
+    "path": "vader/vaderSentiment.py",
+    "url": "https://raw.githubusercontent.com/cjhutto/vaderSentiment/44fc044cd877310ee8278a0eadf34bcd50d41d06/vaderSentiment/vaderSentiment.py",
+    "upstream_digest": "5cc545f33863ca9fba6f13e5c66495e100e2aa11",
+    "sha256": "c9aac2ce0260a64d1d8493eeba4f31216b479f3d90269d1fe5719959a6083bf0",
+    "bytes": 34161
+  },
+  {
+    "path": "vader/vader_lexicon.txt",
+    "url": "https://raw.githubusercontent.com/cjhutto/vaderSentiment/44fc044cd877310ee8278a0eadf34bcd50d41d06/vaderSentiment/vader_lexicon.txt",
+    "upstream_digest": "6059e7ee6c2ad9f8acdd534c6bd09eb6d9bfcc3b",
+    "sha256": "ec636f884f36b5de6a4d681b2f61c08c2ec90eeb440472033f3307d0d6fa8bc9",
+    "bytes": 426786
+  },
+  {
+    "path": "vader/emoji_utf8_lexicon.txt",
+    "url": "https://raw.githubusercontent.com/cjhutto/vaderSentiment/44fc044cd877310ee8278a0eadf34bcd50d41d06/vaderSentiment/emoji_utf8_lexicon.txt",
+    "upstream_digest": "5e1a91b2b957ae6051ae68a2829eb262fe979e27",
+    "sha256": "25b217601fb59d4ed8f89360b719ddb4f352a40df0743f1cfb6f8150d02eb83a",
+    "bytes": 118417
+  },
+  {
+    "path": "uci331.zip",
+    "url": "https://archive.ics.uci.edu/static/public/331/sentiment+labelled+sentences.zip",
+    "upstream_digest": "afc26626d710899948693e1a61405dce197f57ffa719fa1130d346b4cc095343",
+    "sha256": "afc26626d710899948693e1a61405dce197f57ffa719fa1130d346b4cc095343",
+    "bytes": 84188
+  }
+]

@@ -1,0 +1,30 @@
+[
+  {
+    "file": "config.json",
+    "bytes": 660,
+    "url": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/config.json",
+    "sha256": "98d2ff8cc47488d08a2b0b3acf4eb99ef210779b42bd48605f6b8e36acdbf670",
+    "expected_upstream_digest": "f81ead14ab072d65a07817f83a3ee0e5a1890d10"
+  },
+  {
+    "file": "tokenizer.json",
+    "bytes": 7031645,
+    "url": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/tokenizer.json",
+    "sha256": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+    "expected_upstream_digest": "443909a61d429dff23010e5bddd28ff530edda00"
+  },
+  {
+    "file": "tokenizer_config.json",
+    "bytes": 7305,
+    "url": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/tokenizer_config.json",
+    "sha256": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583",
+    "expected_upstream_digest": "07bfe0640cb5a0037f9322287fbfc682806cf672"
+  },
+  {
+    "file": "model.safetensors",
+    "bytes": 3087467144,
+    "url": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/model.safetensors",
+    "sha256": "dd924a11b4c220f385b51ffa522daea7c9f3d850e31b162bb5661df483c6d3ee",
+    "expected_upstream_digest": "dd924a11b4c220f385b51ffa522daea7c9f3d850e31b162bb5661df483c6d3ee"
+  }
+]

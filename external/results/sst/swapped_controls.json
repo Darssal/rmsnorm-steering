@@ -1,0 +1,60 @@
+{
+  "resolved_n": 64,
+  "negative": 25,
+  "metrics": {
+    "geometry": {
+      "estimate": 0.9682051282051282,
+      "ci": [
+        0.9284039918414919,
+        0.9958987854251011
+      ],
+      "defined_resamples": 2000
+    },
+    "negative_clean_margin": {
+      "estimate": 0.9866666666666667,
+      "ci": [
+        0.9645833333333333,
+        1.0
+      ],
+      "defined_resamples": 2000
+    },
+    "negative_probe_score": {
+      "estimate": 0.9661538461538461,
+      "ci": [
+        0.9246967286866545,
+        0.9958987854251011
+      ],
+      "defined_resamples": 2000
+    },
+    "geometry_minus_clean": {
+      "estimate": -0.01846153846153853,
+      "ci": [
+        -0.05569486286513061,
+        0.009668305728088234
+      ],
+      "defined_resamples": 2000
+    },
+    "geometry_minus_probe": {
+      "estimate": 0.002051282051282022,
+      "ci": [
+        0.0,
+        0.009091369157158686
+      ],
+      "defined_resamples": 2000
+    }
+  },
+  "within_true_class": {
+    "0": {
+      "n": 32,
+      "negative": 25,
+      "geometry_auc": 0.9142857142857143,
+      "clean_auc": 0.96
+    },
+    "1": {
+      "n": 32,
+      "negative": 0,
+      "geometry_auc": null,
+      "clean_auc": null
+    }
+  }
+}

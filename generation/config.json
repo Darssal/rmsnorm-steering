@@ -1,0 +1,16 @@
+{
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "dtype": "torch.bfloat16",
+  "torch": "2.7.1+cpu",
+  "transformers": "4.53.3",
+  "layer": 14,
+  "t": 0.25,
+  "thread_count": 2,
+  "batch_prompts": 8,
+  "max_steps": 32,
+  "angle_deg": 76.37783336314632,
+  "b": 0.23551812854229798,
+  "cohort_sha256": "168059bc053a97eed32ba55ed476060aabfdb1ef2409c3d2c18acb2bce50e23a",
+  "protocol_sha256": "1139de8f68c5b1fd415f8020f12383c3565b93bd4b15ee22a622a0b30c6e75ff"
+}

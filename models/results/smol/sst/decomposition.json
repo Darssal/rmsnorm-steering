@@ -1,0 +1,12 @@
+{
+  "test_n": 128,
+  "resolved_both": 128,
+  "signs_changed_by_tangent_projection": 1,
+  "tangent_negative": 87,
+  "median_radial_abs_fraction": 0.06333183347859675,
+  "median_gradient_cosine": -0.013233558081370923,
+  "gradient_cosine_iqr": [
+    -0.023295316958370886,
+    0.0010358665187765763
+  ]
+}

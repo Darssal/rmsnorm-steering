@@ -1,0 +1,94 @@
+{
+  "n": 128,
+  "sign_tables": [
+    {
+      "threshold": 0.001,
+      "matrix_rows_native_neg_pos_cols_frozen_neg_pos": [
+        [
+          88,
+          0
+        ],
+        [
+          3,
+          37
+        ]
+      ],
+      "native_unresolved": 0,
+      "frozen_unresolved": 0,
+      "either_unresolved": 0,
+      "jointly_resolved": 128,
+      "flipped": 3,
+      "native_negative_switch_to_positive_rate_and_exact_ci95": [
+        0.0,
+        0.0,
+        0.041052629057839865
+      ]
+    },
+    {
+      "threshold": 0.0,
+      "matrix_rows_native_neg_pos_cols_frozen_neg_pos": [
+        [
+          88,
+          0
+        ],
+        [
+          3,
+          37
+        ]
+      ],
+      "native_unresolved": 0,
+      "frozen_unresolved": 0,
+      "either_unresolved": 0,
+      "jointly_resolved": 128,
+      "flipped": 3,
+      "native_negative_switch_to_positive_rate_and_exact_ci95": [
+        0.0,
+        0.0,
+        0.041052629057839865
+      ]
+    },
+    {
+      "threshold": 0.01,
+      "matrix_rows_native_neg_pos_cols_frozen_neg_pos": [
+        [
+          88,
+          0
+        ],
+        [
+          3,
+          37
+        ]
+      ],
+      "native_unresolved": 0,
+      "frozen_unresolved": 0,
+      "either_unresolved": 0,
+      "jointly_resolved": 128,
+      "flipped": 3,
+      "native_negative_switch_to_positive_rate_and_exact_ci95": [
+        0.0,
+        0.0,
+        0.041052629057839865
+      ]
+    }
+  ],
+  "native_minus_frozen_mean": 0.09107177672547181,
+  "paired_mean_stratified_bootstrap_ci95": [
+    0.08333751316624105,
+    0.09885969379590047
+  ],
+  "native_minus_frozen_median": 0.08928301401736982,
+  "median_absolute_difference": 0.08928301401736982,
+  "num_positive_native_minus_frozen": 126,
+  "native_vs_existing_finite_difference_max_error": 0.0017060376703739166,
+  "native_vs_existing_finite_difference_median_error": 0.0005477070808410645,
+  "native_vs_existing_finite_difference_sign_disagreements": 0,
+  "frozen_explicit_autograd_check_n": 16,
+  "frozen_explicit_max_error": 2.6372892639736634e-06,
+  "frozen_explicit_median_error": 1.1392162584389354e-06,
+  "frozen_explicit_sign_disagreements": 0,
+  "model": "smol",
+  "task": "sst",
+  "layer_zero_index": 15,
+  "norm_epsilon": 1e-05,
+  "threshold_note": "rows/columns ordered negative then positive"
+}

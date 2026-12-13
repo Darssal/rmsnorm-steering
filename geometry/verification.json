@@ -1,0 +1,33 @@
+{
+  "direct_finite_difference_pairs": 29953,
+  "max_absolute_error": 5.788214352264731e-10,
+  "step": 1e-06,
+  "exclude_shifted_norm_at_most": 0.1,
+  "n_per_dimension": 200000,
+  "seed": 843917,
+  "batch": 2048,
+  "dimensions": [
+    2,
+    3,
+    8,
+    32,
+    128
+  ],
+  "angles_degrees": [
+    15,
+    30,
+    45,
+    60,
+    75
+  ],
+  "conditional_comparisons": 20,
+  "min_conditional_exact_binomial_p": 0.04813789602628231,
+  "conditional_seed": 843919,
+  "min_exact_binomial_p": 0.031092856744968887,
+  "comparisons": 125,
+  "checks_below_bonferroni_0.05": 0,
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "matplotlib": "3.10.8"
+}

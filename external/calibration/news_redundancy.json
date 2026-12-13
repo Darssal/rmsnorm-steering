@@ -1,0 +1,38 @@
+{
+  "canonical": {
+    "n": 64,
+    "loss": {
+      "clean": 0.316170217172132,
+      "combined": 0.3281649176579339,
+      "duplicated_clean": 0.2933452905719116
+    },
+    "auroc": {
+      "clean": 0.951417004048583,
+      "combined": 0.9423076923076923,
+      "duplicated_clean": 0.951417004048583
+    },
+    "combined_minus_duplicated_clean_loss": 0.03481962708602229,
+    "paired_ci": [
+      0.017287209763601034,
+      0.04929392165178434
+    ]
+  },
+  "swapped": {
+    "n": 64,
+    "loss": {
+      "clean": 0.4494894485805865,
+      "combined": 0.4536440496416252,
+      "duplicated_clean": 0.47591366005813956
+    },
+    "auroc": {
+      "clean": 0.884102564102564,
+      "combined": 0.88,
+      "duplicated_clean": 0.884102564102564
+    },
+    "combined_minus_duplicated_clean_loss": -0.02226961041651437,
+    "paired_ci": [
+      -0.06064095723188852,
+      0.009799118907608395
+    ]
+  }
+}

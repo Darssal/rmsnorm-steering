@@ -1,0 +1,12 @@
+# Reference Linux x86-64 environment uses CPython 3.12.
+# Select NumPy 2.3.5 for numeric/figure/native runs or 2.5.5 for HF runs,
+# as described in RUNBOOK.md. CPU PyTorch has a separate wheel index.
+numpy>=2.3.5,<=2.5.5
+scipy==1.17.0
+sympy==1.14.0
+scikit-learn==1.8.0
+matplotlib==3.10.8
+transformers==4.53.3
+tokenizers==0.21.4
+huggingface-hub==0.36.2
+safetensors==0.8.0

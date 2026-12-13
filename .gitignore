@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.cache/
+cache/
+*.partial
+*.part
+*.so
+*.safetensors
+*.npz
+*.bin
+.DS_Store

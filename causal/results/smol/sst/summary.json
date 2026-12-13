@@ -1,0 +1,89 @@
+{
+  "layer_zero_index": 15,
+  "epsilon": 1e-05,
+  "max_zero_dose_gap_discrepancy": 0.0,
+  "max_natural_vs_main_run_discrepancy": 4.172325134277344e-06,
+  "max_frozen_layer_vs_direct_formula_error": 9.5367431640625e-07,
+  "rows": [
+    {
+      "model": "smol",
+      "task": "sst",
+      "dose": 0.0,
+      "n": 32,
+      "mean_natural_shift": 0.0,
+      "mean_frozen_shift": 0.0,
+      "mean_natural_minus_frozen": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0,
+      "median_absolute_difference": 0.0,
+      "signs_resolved": 0,
+      "opposite_signs": 0,
+      "negative_natural": 0,
+      "negative_frozen": 0,
+      "denominator_ratio_range": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "model": "smol",
+      "task": "sst",
+      "dose": 0.05,
+      "n": 32,
+      "mean_natural_shift": -0.016416683793067932,
+      "mean_frozen_shift": -0.02025308832526207,
+      "mean_natural_minus_frozen": 0.0038364045321941376,
+      "ci95_low": 0.003206915780901909,
+      "ci95_high": 0.004518183693289757,
+      "median_absolute_difference": 0.0033646821975708008,
+      "signs_resolved": 32,
+      "opposite_signs": 0,
+      "negative_natural": 22,
+      "negative_frozen": 22,
+      "denominator_ratio_range": [
+        0.9898152947425842,
+        0.9942140579223633
+      ]
+    },
+    {
+      "model": "smol",
+      "task": "sst",
+      "dose": 0.25,
+      "n": 32,
+      "mean_natural_shift": -0.20457788556814194,
+      "mean_frozen_shift": -0.204697260633111,
+      "mean_natural_minus_frozen": 0.0001193750649690628,
+      "ci95_low": -0.0010051510762423277,
+      "ci95_high": 0.00113756051287055,
+      "median_absolute_difference": 0.0012791156768798828,
+      "signs_resolved": 32,
+      "opposite_signs": 0,
+      "negative_natural": 29,
+      "negative_frozen": 29,
+      "denominator_ratio_range": [
+        0.9739975333213806,
+        0.996147096157074
+      ]
+    },
+    {
+      "model": "smol",
+      "task": "sst",
+      "dose": 0.75,
+      "n": 32,
+      "mean_natural_shift": -0.3505673538893461,
+      "mean_frozen_shift": -0.42930295318365097,
+      "mean_natural_minus_frozen": 0.07873559929430485,
+      "ci95_low": 0.06015436677262187,
+      "ci95_high": 0.09947727853432298,
+      "median_absolute_difference": 0.07246321439743042,
+      "signs_resolved": 32,
+      "opposite_signs": 1,
+      "negative_natural": 26,
+      "negative_frozen": 27,
+      "denominator_ratio_range": [
+        1.104994773864746,
+        1.1627237796783447
+      ]
+    }
+  ]
+}

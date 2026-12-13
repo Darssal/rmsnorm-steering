@@ -1,0 +1,29 @@
+{
+  "paired_n": 64,
+  "paired_resolved": 64,
+  "terminal_sign_flips": 15,
+  "same_clean_choice": 53,
+  "metrics": {
+    "clean_auc_swapped_minus_canonical": {
+      "estimate": -0.0361328125,
+      "ci": [
+        -0.0781494140625,
+        -0.005859375
+      ]
+    },
+    "clean_choice_flip_rate": {
+      "estimate": 0.171875,
+      "ci": [
+        0.09375,
+        0.265625
+      ]
+    },
+    "terminal_sign_flip_rate": {
+      "estimate": 0.234375,
+      "ci": [
+        0.140625,
+        0.34375
+      ]
+    }
+  }
+}

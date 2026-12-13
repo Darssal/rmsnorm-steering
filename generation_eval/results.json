@@ -1,0 +1,508 @@
+{
+  "protocol_sha256": "3f382282267cd4cefaa529c714f4739f20745bfe4b8943cf8a07a84a01b7ddad",
+  "input_sha256": "c5c5ca27a9ea509a0313d450b3c5af454bee82cfa2ff5481c97cef896fa64362",
+  "n_prompts": 128,
+  "unique_nonempty": 299,
+  "empty_by_arm": {
+    "clean": 0,
+    "native": 0,
+    "frozen": 0
+  },
+  "pairs": {
+    "native_minus_clean": {
+      "identical": 7,
+      "both_empty": 0,
+      "distilbert": {
+        "n": 128,
+        "scoreable": 128,
+        "single_empty": 0,
+        "declines": 10,
+        "mean": {
+          "estimate": -0.017311362262944385,
+          "ci95": [
+            -0.07857462798834831,
+            0.042017888067286416
+          ]
+        },
+        "median": {
+          "estimate": -1.2865944881923497e-05,
+          "ci95": [
+            -3.6964651371818036e-05,
+            -2.980232238769531e-07
+          ]
+        },
+        "rate": {
+          "estimate": 0.078125,
+          "ci95": [
+            0.0390625,
+            0.125
+          ]
+        },
+        "wilson95": [
+          0.042987375050982234,
+          0.13784693180479046
+        ],
+        "missing_incidence_bounds": [
+          0.078125,
+          0.078125
+        ],
+        "empty_as_neutral": {
+          "n": 128,
+          "scoreable": 128,
+          "single_empty": 0,
+          "declines": 10,
+          "mean": {
+            "estimate": -0.017311362262944385,
+            "ci95": [
+              -0.07857462798834831,
+              0.042017888067286416
+            ]
+          },
+          "median": {
+            "estimate": -1.2865944881923497e-05,
+            "ci95": [
+              -3.6964651371818036e-05,
+              -2.980232238769531e-07
+            ]
+          },
+          "rate": {
+            "estimate": 0.078125,
+            "ci95": [
+              0.0390625,
+              0.125
+            ]
+          },
+          "wilson95": [
+            0.042987375050982234,
+            0.13784693180479046
+          ],
+          "missing_incidence_bounds": [
+            0.078125,
+            0.078125
+          ]
+        }
+      },
+      "vader": {
+        "n": 128,
+        "scoreable": 128,
+        "single_empty": 0,
+        "declines": 33,
+        "mean": {
+          "estimate": -0.012547265625000003,
+          "ci95": [
+            -0.04637607421875,
+            0.020783876953125
+          ]
+        },
+        "median": {
+          "estimate": 0.0,
+          "ci95": [
+            -0.030624999999999958,
+            0.0
+          ]
+        },
+        "rate": {
+          "estimate": 0.2578125,
+          "ci95": [
+            0.1875,
+            0.3359375
+          ]
+        },
+        "wilson95": [
+          0.18986902089941157,
+          0.33986919229556906
+        ],
+        "missing_incidence_bounds": [
+          0.2578125,
+          0.2578125
+        ],
+        "empty_as_neutral": {
+          "n": 128,
+          "scoreable": 128,
+          "single_empty": 0,
+          "declines": 33,
+          "mean": {
+            "estimate": -0.012547265625000003,
+            "ci95": [
+              -0.04637607421875,
+              0.020783876953125
+            ]
+          },
+          "median": {
+            "estimate": 0.0,
+            "ci95": [
+              -0.030624999999999958,
+              0.0
+            ]
+          },
+          "rate": {
+            "estimate": 0.2578125,
+            "ci95": [
+              0.1875,
+              0.3359375
+            ]
+          },
+          "wilson95": [
+            0.18986902089941157,
+            0.33986919229556906
+          ],
+          "missing_incidence_bounds": [
+            0.2578125,
+            0.2578125
+          ]
+        }
+      }
+    },
+    "frozen_minus_clean": {
+      "identical": 8,
+      "both_empty": 0,
+      "distilbert": {
+        "n": 128,
+        "scoreable": 128,
+        "single_empty": 0,
+        "declines": 8,
+        "mean": {
+          "estimate": 0.004813827031625806,
+          "ci95": [
+            -0.05516800187923252,
+            0.0630938182450989
+          ]
+        },
+        "median": {
+          "estimate": -3.9963124436326325e-06,
+          "ci95": [
+            -2.1576881408691406e-05,
+            0.0
+          ]
+        },
+        "rate": {
+          "estimate": 0.0625,
+          "ci95": [
+            0.0234375,
+            0.109375
+          ]
+        },
+        "wilson95": [
+          0.032006925695061195,
+          0.11848791104425864
+        ],
+        "missing_incidence_bounds": [
+          0.0625,
+          0.0625
+        ],
+        "empty_as_neutral": {
+          "n": 128,
+          "scoreable": 128,
+          "single_empty": 0,
+          "declines": 8,
+          "mean": {
+            "estimate": 0.004813827031625806,
+            "ci95": [
+              -0.05516800187923252,
+              0.0630938182450989
+            ]
+          },
+          "median": {
+            "estimate": -3.9963124436326325e-06,
+            "ci95": [
+              -2.1576881408691406e-05,
+              0.0
+            ]
+          },
+          "rate": {
+            "estimate": 0.0625,
+            "ci95": [
+              0.0234375,
+              0.109375
+            ]
+          },
+          "wilson95": [
+            0.032006925695061195,
+            0.11848791104425864
+          ],
+          "missing_incidence_bounds": [
+            0.0625,
+            0.0625
+          ]
+        }
+      },
+      "vader": {
+        "n": 128,
+        "scoreable": 128,
+        "single_empty": 0,
+        "declines": 29,
+        "mean": {
+          "estimate": -0.014069140625000004,
+          "ci95": [
+            -0.049171591796875004,
+            0.019495390624999998
+          ]
+        },
+        "median": {
+          "estimate": 0.0,
+          "ci95": [
+            -0.021425000000000055,
+            0.0
+          ]
+        },
+        "rate": {
+          "estimate": 0.2265625,
+          "ci95": [
+            0.15625,
+            0.3046875
+          ]
+        },
+        "wilson95": [
+          0.16263248458646723,
+          0.30642678837560766
+        ],
+        "missing_incidence_bounds": [
+          0.2265625,
+          0.2265625
+        ],
+        "empty_as_neutral": {
+          "n": 128,
+          "scoreable": 128,
+          "single_empty": 0,
+          "declines": 29,
+          "mean": {
+            "estimate": -0.014069140625000004,
+            "ci95": [
+              -0.049171591796875004,
+              0.019495390624999998
+            ]
+          },
+          "median": {
+            "estimate": 0.0,
+            "ci95": [
+              -0.021425000000000055,
+              0.0
+            ]
+          },
+          "rate": {
+            "estimate": 0.2265625,
+            "ci95": [
+              0.15625,
+              0.3046875
+            ]
+          },
+          "wilson95": [
+            0.16263248458646723,
+            0.30642678837560766
+          ],
+          "missing_incidence_bounds": [
+            0.2265625,
+            0.2265625
+          ]
+        }
+      }
+    },
+    "native_minus_frozen": {
+      "identical": 77,
+      "both_empty": 0,
+      "distilbert": {
+        "n": 128,
+        "scoreable": 128,
+        "single_empty": 0,
+        "declines": 4,
+        "mean": {
+          "estimate": -0.02212518929457019,
+          "ci95": [
+            -0.05888526107644339,
+            0.008297303885305495
+          ]
+        },
+        "median": {
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "rate": {
+          "estimate": 0.03125,
+          "ci95": [
+            0.0078125,
+            0.0625
+          ]
+        },
+        "wilson95": [
+          0.012218265245053381,
+          0.07759763126136075
+        ],
+        "missing_incidence_bounds": [
+          0.03125,
+          0.03125
+        ],
+        "empty_as_neutral": {
+          "n": 128,
+          "scoreable": 128,
+          "single_empty": 0,
+          "declines": 4,
+          "mean": {
+            "estimate": -0.02212518929457019,
+            "ci95": [
+              -0.05888526107644339,
+              0.008297303885305495
+            ]
+          },
+          "median": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "rate": {
+            "estimate": 0.03125,
+            "ci95": [
+              0.0078125,
+              0.0625
+            ]
+          },
+          "wilson95": [
+            0.012218265245053381,
+            0.07759763126136075
+          ],
+          "missing_incidence_bounds": [
+            0.03125,
+            0.03125
+          ]
+        }
+      },
+      "vader": {
+        "n": 128,
+        "scoreable": 128,
+        "single_empty": 0,
+        "declines": 14,
+        "mean": {
+          "estimate": 0.0015218750000000024,
+          "ci95": [
+            -0.018759189453125,
+            0.02138556640624999
+          ]
+        },
+        "median": {
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "rate": {
+          "estimate": 0.109375,
+          "ci95": [
+            0.0546875,
+            0.1640625
+          ]
+        },
+        "wilson95": [
+          0.06627879570700111,
+          0.17523445138167731
+        ],
+        "missing_incidence_bounds": [
+          0.109375,
+          0.109375
+        ],
+        "empty_as_neutral": {
+          "n": 128,
+          "scoreable": 128,
+          "single_empty": 0,
+          "declines": 14,
+          "mean": {
+            "estimate": 0.0015218750000000024,
+            "ci95": [
+              -0.018759189453125,
+              0.02138556640624999
+            ]
+          },
+          "median": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "rate": {
+            "estimate": 0.109375,
+            "ci95": [
+              0.0546875,
+              0.1640625
+            ]
+          },
+          "wilson95": [
+            0.06627879570700111,
+            0.17523445138167731
+          ],
+          "missing_incidence_bounds": [
+            0.109375,
+            0.109375
+          ]
+        }
+      }
+    }
+  },
+  "joint": {
+    "distilbert": {
+      "common_scoreable": 128,
+      "native_only": 3,
+      "both": 7,
+      "frozen_only": 1,
+      "neither": 117,
+      "native_minus_frozen_risk_difference": {
+        "estimate": 0.015625,
+        "ci95": [
+          -0.015625,
+          0.046875
+        ]
+      }
+    },
+    "vader": {
+      "common_scoreable": 128,
+      "native_only": 7,
+      "both": 26,
+      "frozen_only": 3,
+      "neither": 92,
+      "native_minus_frozen_risk_difference": {
+        "estimate": 0.03125,
+        "ci95": [
+          -0.015625,
+          0.078125
+        ]
+      }
+    }
+  },
+  "agreement": {
+    "native_minus_clean": {
+      "both_decline": 8,
+      "distilbert_only": 2,
+      "vader_only": 25,
+      "neither": 93
+    },
+    "frozen_minus_clean": {
+      "both_decline": 6,
+      "distilbert_only": 2,
+      "vader_only": 23,
+      "neither": 97
+    },
+    "native_minus_frozen": {
+      "both_decline": 2,
+      "distilbert_only": 2,
+      "vader_only": 12,
+      "neither": 112
+    }
+  },
+  "native_geometry": {
+    "path_stat_unavailable": 0,
+    "pair_unscoreable": 0,
+    "total_evaluated_steps": 2962,
+    "negative_steps": 0,
+    "paths_with_any_local_negative": 0,
+    "crosstab": {
+      "any_local_negative=False,material_decline=False": 118,
+      "any_local_negative=False,material_decline=True": 10,
+      "any_local_negative=True,material_decline=False": 0,
+      "any_local_negative=True,material_decline=True": 0
+    }
+  }
+}

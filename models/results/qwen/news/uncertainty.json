@@ -1,0 +1,25 @@
+{
+  "bootstrap_replicates": 2000,
+  "bootstrap_seed": 18704,
+  "local_negative_wilson95": [
+    0.0,
+    0.029136956273508416
+  ],
+  "terminal_negative_wilson95": [
+    0.2316056151523922,
+    0.38915100839194705
+  ],
+  "slope_spearman_ci95": [
+    -0.7491574705768789,
+    -0.528965592382651
+  ],
+  "slope_negative_auroc_ci95": [
+    0.1320248290356986,
+    0.2787237321378537
+  ],
+  "clean_logit_auroc_ci95": [
+    0.748046875,
+    0.8840393066406249
+  ],
+  "central_vs_forward_sign_agreement_at_pt05": 0.9765625
+}
